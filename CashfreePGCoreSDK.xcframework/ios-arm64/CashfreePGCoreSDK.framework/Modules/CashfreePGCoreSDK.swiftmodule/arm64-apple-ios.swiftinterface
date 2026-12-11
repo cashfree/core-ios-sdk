@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
 // swift-module-flags: -target arm64-apple-ios13.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name CashfreePGCoreSDK
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
 import AppTrackingTransparency
 import CFNetworkSDK
 import CashfreeAnalyticsSDK
@@ -256,6 +256,25 @@ extension CashfreePGCoreSDK.CashfreeError : Swift.CustomStringConvertible {
     @objc final public func build() throws -> CashfreePGCoreSDK.CFNetbankingPayment
     @objc deinit
   }
+  @objc deinit
+}
+public struct CFBankConstants {
+  public static let sbiYONOName: Swift.String
+  public static let sbiYONOPackage: Swift.String
+  public static let auBankName: Swift.String
+  public static let auBankPackage: Swift.String
+  public static let federalBankName: Swift.String
+  public static let federalBankPackage: Swift.String
+  public static let yesBankName: Swift.String
+  public static let yesBankPackage: Swift.String
+  public static let axisBankName: Swift.String
+  public static let axisBankPackage: Swift.String
+  public static let hdfcBankName: Swift.String
+  public static let hdfcBankPackage: Swift.String
+}
+@_inheritsConvenienceInitializers @objc public class CFBankUtils : ObjectiveC.NSObject {
+  @objc override dynamic public init()
+  @objc public func getInstalledBankingApplications() -> [[Swift.String : Swift.String]]
   @objc deinit
 }
 public enum CFCardValidator : Swift.Int, Swift.CustomStringConvertible {
@@ -592,6 +611,7 @@ extension CashfreePGCoreSDK.CFUPIMODE : Swift.CustomStringConvertible {
   @_Concurrency.MainActor @preconcurrency final public func present(content: UIKit.UIView?, over presentingViewController: UIKit.UIViewController, animated: Swift.Bool = true, preferredHeight: CoreFoundation.CGFloat = 0)
   #endif
   @objc(setContentView:) @_Concurrency.MainActor @preconcurrency final public func setContent(_ view: UIKit.UIView)
+  @objc @_Concurrency.MainActor @preconcurrency final public func refreshSheetHeight(animated: Swift.Bool = true)
   @objc @_Concurrency.MainActor @preconcurrency final public func dismissSheet(animated: Swift.Bool = true)
   #if compiler(>=5.3) && $NonescapableTypes
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(nibName nibNameOrNil: Swift.String?, bundle nibBundleOrNil: Foundation.Bundle?)
@@ -614,26 +634,31 @@ extension CashfreePGCoreSDK.CFUPIMODE : Swift.CustomStringConvertible {
   final public let quickUPIApps: [CashfreePGCoreSDK.CFQuickUPIApp]
   @objc deinit
 }
-@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency final public class CFUPIAppsSelectionView : UIKit.UIView {
+public struct CFSubscriptionSheetDetails {
+  public let isOnDemand: Swift.Bool
+  public let title: Swift.String
+  public let billingSubtitle: Swift.String?
+  public let verificationAmount: Swift.Double
+  public let verificationCurrency: Swift.String
+  public let showsVerificationChargeRow: Swift.Bool
+  public let isVerificationRefundable: Swift.Bool
+  public let onDemandFromDate: Swift.String?
+  public let periodicFromDate: Swift.String?
+  public let periodicRecurringDisplay: Swift.String?
+  public let tillDateDisplay: Swift.String?
+}
+@_hasMissingDesignatedInitializers @objc public class CFSubsCheckoutConfigurationResponse : ObjectiveC.NSObject {
+  final public let merchantName: Swift.String
+  final public let authorizationAmount: Swift.Double?
+  final public let authorizationCurrency: Swift.String
+  final public let quickUPIApps: [CashfreePGCoreSDK.CFQuickUPIApp]
+  final public let subscriptionSheetDetails: CashfreePGCoreSDK.CFSubscriptionSheetDetails?
   @objc deinit
 }
-public struct CFBankConstants {
-  public static let sbiYONOName: Swift.String
-  public static let sbiYONOPackage: Swift.String
-  public static let auBankName: Swift.String
-  public static let auBankPackage: Swift.String
-  public static let federalBankName: Swift.String
-  public static let federalBankPackage: Swift.String
-  public static let yesBankName: Swift.String
-  public static let yesBankPackage: Swift.String
-  public static let axisBankName: Swift.String
-  public static let axisBankPackage: Swift.String
-  public static let hdfcBankName: Swift.String
-  public static let hdfcBankPackage: Swift.String
+@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency final public class CFUPIAppsSelectionSubsView : UIKit.UIView {
+  @objc deinit
 }
-@_inheritsConvenienceInitializers @objc public class CFBankUtils : ObjectiveC.NSObject {
-  @objc override dynamic public init()
-  @objc public func getInstalledBankingApplications() -> [[Swift.String : Swift.String]]
+@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency final public class CFUPIAppsSelectionView : UIKit.UIView {
   @objc deinit
 }
 extension UIKit.UITextField {
@@ -692,6 +717,7 @@ extension UIKit.UITextField {
   @objc final public func doSubsPayment(subscriptionPayment: CashfreePGCoreSDK.CFPayment, viewController: UIKit.UIViewController) throws
   @objc final public func startSubscriptionPayment(payment: CashfreePGCoreSDK.CFPayment, viewController: UIKit.UIViewController) throws
   @objc final public func doUPIPayment(session: CashfreePGCoreSDK.CFSession, platform: Swift.String, viewController: UIKit.UIViewController) throws
+  @objc final public func doSubsUPIPayment(session: CashfreePGCoreSDK.CFSubscriptionSession, platform: Swift.String, viewController: UIKit.UIViewController) throws
   @objc final public func doWorkflowPayment(workflowPayment: CashfreePGCoreSDK.CFPayment, viewController: UIKit.UIViewController) throws
   @objc final public func cancelPayment()
   @objc deinit

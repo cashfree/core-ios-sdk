@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		0XH/FrreIdKx8xjQyEIxZ8esqDY=
+		+wiKgTtW9rlNOgDlze1SIoRD3Og=
 		</data>
 		<key>CF2FAWebViewController.nib</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Headers/CashfreePGCoreSDK-Swift.h</key>
 		<data>
-		JZChbaha4phU5bZhGxriAnaZbgg=
+		ycj5d/cBSq1bsLoUWHDCuWvaeBk=
 		</data>
 		<key>Headers/CashfreePGCoreSDK.h</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		pfQaIM5CYLLhaaLFYiJZM4wzblQ=
+		LfStdsgtyu8RoYVsM9a/jzncBWc=
 		</data>
 		<key>Lato-SemiBold.ttf</key>
 		<data>
@@ -62,23 +62,23 @@
 		</data>
 		<key>Modules/CashfreePGCoreSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		n9GP798+B3zmPbNlNbCWqu8ltFs=
+		V90+xqYZQsNkWjfoen5gY0+e1gY=
 		</data>
 		<key>Modules/CashfreePGCoreSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		W5JKp8pP1jr0jw8KaBbVm2i/p5E=
+		KaVMmUMfVPxeJKuLUZY+NQv/DEU=
 		</data>
 		<key>Modules/CashfreePGCoreSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		tlpTq6p8iCImSuPUzIY9ulpup6c=
+		AbqeBaxp/N4Korsgts5g7pM7jfo=
 		</data>
 		<key>Modules/CashfreePGCoreSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		W5JKp8pP1jr0jw8KaBbVm2i/p5E=
+		KaVMmUMfVPxeJKuLUZY+NQv/DEU=
 		</data>
 		<key>Modules/CashfreePGCoreSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		mtlFHuUrynnB2861QqGPX3ERcKU=
+		YjNytMQO79yIbe1YZkHpBf0jKdg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -91,7 +91,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+f1HF6yQUJNz5DfNdtWI7ymuztBMtEVGzQhcFFNsMlk=
+			FspgwGwu1ed47dATvnJYhvYYhNQvfUQAR/UMeLpGryc=
 			</data>
 		</dict>
 		<key>CF2FAWebViewController.nib</key>
@@ -161,7 +161,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			26BcuvKnasxFMY9k3s9aPWN+bOQYdAc14ibfDAbmnfk=
+			AR1kAdoVdmAbndqZFl4myU11Y+sGkb1DzJEVXzBE6AU=
 			</data>
 		</dict>
 		<key>Headers/CashfreePGCoreSDK.h</key>
@@ -182,35 +182,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aqWHnh5mJSGQ/sJQuvNWPT2z4eHPs4uGlaKGfeL20zs=
+			cbRSmiYn/jDuVYg9cgUHkgm72VRgQaRFrGK3fIJaLsU=
 			</data>
 		</dict>
 		<key>Modules/CashfreePGCoreSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SXddaYw5mOfePFVOwQLKSaBvwuPzDeL+tzmZPzmxvuQ=
+			YsX+NmveLwIZLCBTZRWAZVlXnynlLwr5fOU+3+BaSrw=
 			</data>
 		</dict>
 		<key>Modules/CashfreePGCoreSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RzSdA1IzWgp2vFAnW0wbnNW0X2HgshRjaoCCraV51x4=
+			DJK0mCAR8MTR1rWqlrh5/CEu26KIz52cm8krhx5FIdQ=
 			</data>
 		</dict>
 		<key>Modules/CashfreePGCoreSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SXddaYw5mOfePFVOwQLKSaBvwuPzDeL+tzmZPzmxvuQ=
+			YsX+NmveLwIZLCBTZRWAZVlXnynlLwr5fOU+3+BaSrw=
 			</data>
 		</dict>
 		<key>Modules/CashfreePGCoreSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l5UImr3v7IIGi15RCm/xa8Pq8u3OOXg4abtkRwJlKFY=
+			2qByVQpsYgF1ohL3UxbT7vXpLeTZ4fjfYgX5VTpDBVE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
