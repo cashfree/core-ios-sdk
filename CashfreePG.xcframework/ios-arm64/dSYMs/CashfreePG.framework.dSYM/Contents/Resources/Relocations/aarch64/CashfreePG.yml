@@ -2,22 +2,21 @@
 triple:          'arm64-apple-darwin'
 binary-path:     '/tmp/iphoneos/device/Build/Intermediates.noindex/ArchiveIntermediates/CashfreePG/InstallationBuildProductsLocation/Library/Frameworks/CashfreePG.framework/CashfreePG'
 relocations:
-  - { offset: 0x6D965, size: 0x8, addend: 0x0, symName: _CashfreePGVersionString, symObjAddr: 0x0, symBinAddr: 0x7630, symSize: 0x0 }
-  - { offset: 0x6D99C, size: 0x8, addend: 0x0, symName: _CashfreePGVersionNumber, symObjAddr: 0x30, symBinAddr: 0x7660, symSize: 0x0 }
-  - { offset: 0x6DA02, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC6sharedACvpZ', symObjAddr: 0x7018, symBinAddr: 0xCA20, symSize: 0x0 }
-  - { offset: 0x6DB31, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC6shared_WZ', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0x2C }
-  - { offset: 0x6DBCA, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledNameV2, symObjAddr: 0x730, symBinAddr: 0x4730, symSize: 0x44 }
-  - { offset: 0x6DBDE, size: 0x8, addend: 0x0, symName: '_$s17CashfreePGCoreSDK0A5ErrorOACs0D0AAWl', symObjAddr: 0x774, symBinAddr: 0x4774, symSize: 0x40 }
-  - { offset: 0x6DBF2, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceCfETo', symObjAddr: 0x1234, symBinAddr: 0x5234, symSize: 0x3C }
-  - { offset: 0x6DC42, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceCMa', symObjAddr: 0x12F8, symBinAddr: 0x52F8, symSize: 0x20 }
-  - { offset: 0x6DC56, size: 0x8, addend: 0x0, symName: '_$s17CashfreePGCoreSDK18CFResponseDelegate_pSgXwWOh', symObjAddr: 0x1318, symBinAddr: 0x5318, symSize: 0x24 }
-  - { offset: 0x6DC97, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceCACyc33_7A2626B8FE03C2042129BEAD30E28628LlfcTo', symObjAddr: 0x2C, symBinAddr: 0x402C, symSize: 0x74 }
-  - { offset: 0x6DCDE, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC11getInstanceACyFZ', symObjAddr: 0xA0, symBinAddr: 0x40A0, symSize: 0x40 }
-  - { offset: 0x6DD6A, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC11setCallbackyy0A9PGCoreSDK18CFResponseDelegate_pF', symObjAddr: 0xE0, symBinAddr: 0x40E0, symSize: 0x14 }
-  - { offset: 0x6DDB6, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC11setCallbackyy0A9PGCoreSDK18CFResponseDelegate_pFTo', symObjAddr: 0xF4, symBinAddr: 0x40F4, symSize: 0x14 }
-  - { offset: 0x6DEBC, size: 0x8, addend: 0x0, symName: '_$sSlsE6prefixy11SubSequenceQzSiFSS_Tg5Tf4ng_n', symObjAddr: 0x1270, symBinAddr: 0x5270, symSize: 0x88 }
-  - { offset: 0x6DF76, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC9doPayment_14viewControllery0A9PGCoreSDK0C0C_So06UIViewI0CtKF', symObjAddr: 0x108, symBinAddr: 0x4108, symSize: 0x628 }
-  - { offset: 0x6E2E9, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC17startSubscription_14viewControllery0A9PGCoreSDK0C0C_So06UIViewI0CtKF', symObjAddr: 0x8BC, symBinAddr: 0x48BC, symSize: 0x334 }
-  - { offset: 0x6E49D, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC12doUPIPayment_14viewControllery0A9PGCoreSDK9CFSessionC_So06UIViewI0CtKF', symObjAddr: 0xBFC, symBinAddr: 0x4BFC, symSize: 0x2C4 }
-  - { offset: 0x6E639, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceCfD', symObjAddr: 0x1200, symBinAddr: 0x5200, symSize: 0x34 }
+  - { offset: 0x6D9A5, size: 0x8, addend: 0x0, symName: _CashfreePGVersionString, symObjAddr: 0x0, symBinAddr: 0x7680, symSize: 0x0 }
+  - { offset: 0x6D9DC, size: 0x8, addend: 0x0, symName: _CashfreePGVersionNumber, symObjAddr: 0x30, symBinAddr: 0x76B0, symSize: 0x0 }
+  - { offset: 0x6DA42, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC6sharedACvpZ', symObjAddr: 0x6758, symBinAddr: 0xCA30, symSize: 0x0 }
+  - { offset: 0x6DB4B, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC6shared_WZ', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0x2C }
+  - { offset: 0x6DBE4, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledNameV2, symObjAddr: 0x730, symBinAddr: 0x4730, symSize: 0x50 }
+  - { offset: 0x6DBF8, size: 0x8, addend: 0x0, symName: '_$s17CashfreePGCoreSDK0A5ErrorOACs0D0AAWl', symObjAddr: 0x780, symBinAddr: 0x4780, symSize: 0x40 }
+  - { offset: 0x6DC0C, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceCfETo', symObjAddr: 0x12A0, symBinAddr: 0x52A0, symSize: 0x3C }
+  - { offset: 0x6DC5C, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceCMa', symObjAddr: 0x1364, symBinAddr: 0x5364, symSize: 0x20 }
+  - { offset: 0x6DC70, size: 0x8, addend: 0x0, symName: '_$s17CashfreePGCoreSDK18CFResponseDelegate_pSgXwWOh', symObjAddr: 0x1384, symBinAddr: 0x5384, symSize: 0x24 }
+  - { offset: 0x6DCB1, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceCACyc33_7A2626B8FE03C2042129BEAD30E28628LlfcTo', symObjAddr: 0x2C, symBinAddr: 0x402C, symSize: 0x74 }
+  - { offset: 0x6DCF8, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC11getInstanceACyFZ', symObjAddr: 0xA0, symBinAddr: 0x40A0, symSize: 0x40 }
+  - { offset: 0x6DD78, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC11setCallbackyy0A9PGCoreSDK18CFResponseDelegate_pF', symObjAddr: 0xE0, symBinAddr: 0x40E0, symSize: 0x14 }
+  - { offset: 0x6DDC4, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC11setCallbackyy0A9PGCoreSDK18CFResponseDelegate_pFTo', symObjAddr: 0xF4, symBinAddr: 0x40F4, symSize: 0x14 }
+  - { offset: 0x6DECA, size: 0x8, addend: 0x0, symName: '_$sSlsE6prefixy11SubSequenceQzSiFSS_Tg5Tf4ng_n', symObjAddr: 0x12DC, symBinAddr: 0x52DC, symSize: 0x88 }
+  - { offset: 0x6DF84, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC9doPayment_14viewControllery0A9PGCoreSDK0C0C_So06UIViewI0CtKF', symObjAddr: 0x108, symBinAddr: 0x4108, symSize: 0x628 }
+  - { offset: 0x6E2F7, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceC17startSubscription_14viewControllery0A9PGCoreSDK0C0C_So06UIViewI0CtKF', symObjAddr: 0x8C8, symBinAddr: 0x48C8, symSize: 0x334 }
+  - { offset: 0x6E4AB, size: 0x8, addend: 0x0, symName: '_$s10CashfreePG23CFPaymentGatewayServiceCfD', symObjAddr: 0x126C, symBinAddr: 0x526C, symSize: 0x34 }
 ...
